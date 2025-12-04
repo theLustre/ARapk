@@ -1,0 +1,4 @@
+Placeholder file for AR cube model.
+You can later replace this with a real 3D asset (e.g. .obj/.glb) and update the loading code accordingly.
+
+
